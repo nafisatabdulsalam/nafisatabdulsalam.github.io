@@ -1,20 +1,20 @@
-# Nafisat’s academic portfolio
+# Academic portfolio
 
-Open index.html in a browser, or open this folder in VS Code. No build or installation is required.
+A single-page academic portfolio built with HTML, CSS and JavaScript. No build tools or dependencies are required.
 
-- index.html: biography, news, education, publications, projects, experience and community. Each section has an editing comment.
-- assets/style.css: wine colour, font sizes, page width and image sizes.
-- assets/script.js: LinkedIn, GitHub, Scholar and publication links. Blank URLs stay unavailable until configured.
-- assets/images/profile.png: your portrait.
-- assets/images/publications/: research figures. Images are contained, not cropped; click to open the original.
-- assets/Nafisat-Abdulsalam-CV.pdf: your original uploaded CV, unchanged.
+## Reuse
 
-The Beyond Dice image now uses the supplied predictions.png (the old page referenced a missing beyond_dice.png).
+1. Copy or fork this repository and open `index.html` in a browser to preview it.
+2. Edit `index.html` to update the biography, news, education, publications, projects, experience and community sections.
+3. Replace `assets/images/profile.png` and the figures in `assets/images/publications/` with your own images. Update the image paths in `index.html` as needed.
+4. Replace the CV PDF and update its link in `index.html`.
+5. Add social and publication URLs in `assets/script.js`. Blank URLs remain disabled.
+6. Adjust colours, typography, spacing and image sizes in `assets/style.css`.
 
-Projects are drawn from the research described in your uploaded homepage. Edit or add project articles as your work develops. Publication venue labels and dates are preserved from your uploaded portfolio.
+## Publish with GitHub Pages
 
-## Publishing on GitHub Pages
-Copy the contents of this folder into your website repository (keep your existing .git folder). This is a single-page site; remove the old gallery.html, experience.html and publications.html if they are still in your repository. Commit and push, then serve the repository root through GitHub Pages. Your index.html and assets folder must sit at the repository root, not inside an extra portfolio folder.
+Keep `index.html` and the `assets` folder at the root of your repository. Push the files to GitHub, then enable GitHub Pages in the repository settings and select the branch and root folder as the publishing source.
 
 ## Design
-A simple academic layout inspired by https://elizazhou96.github.io/, implemented as original plain HTML/CSS/JavaScript. No calendar, booking widget or gallery is included.
+
+The layout is inspired by [Eliza Zhou's academic website](https://elizazhou96.github.io/).
